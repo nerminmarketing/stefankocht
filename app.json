@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Stefan kocht",
+    "slug": "stefankocht",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "stefankocht",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#6F7F62"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "at.stefankocht.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#6F7F62"
+      },
+      "package": "at.stefankocht.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
